@@ -13990,5 +13990,99 @@
         "detail": null
       }
     ]
+  },
+  {
+    "id": "2026-12-03",
+    "date": "2026-12-03",
+    "source_url": "https://www.kingston-ny.gov/filestorage/8399/10476/16128/16479/74167/2026.12.3_hlpc_agenda_%28Updated%29.pdf",
+    "source_file": "2026.12.3_hlpc_agenda_(Updated).pdf",
+    "status": "scheduled",
+    "comment_deadline": "December 1,\n2026 at 2PM",
+    "location": "In-Person \u2013 Conference Room #1, City Hall, 6:30 PM",
+    "start_time": "6:30 PM",
+    "meeting_type": "regular",
+    "members_expected": [
+      {
+        "name": "Mark Grunblatt",
+        "role": "Chairman"
+      },
+      {
+        "name": "Kevin McEvoy",
+        "role": null
+      },
+      {
+        "name": "Andrea Puetz",
+        "role": "RA"
+      },
+      {
+        "name": "Robert Tonner",
+        "role": null
+      },
+      {
+        "name": "Nettie Morano",
+        "role": null
+      },
+      {
+        "name": "Matthew Rickie",
+        "role": null
+      }
+    ],
+    "items": [
+      {
+        "id": "2026-12-03-a1",
+        "number": 1,
+        "title": "Adoption of the HLPC Meeting Minutes of November 5, 2026:",
+        "address": null,
+        "sbl": null,
+        "seqr": null,
+        "ward": null,
+        "zone": null,
+        "districts": [],
+        "project_url": "https://cityofkingstonny.municollab.com/hlpc/meetings/2026/11/05/78ca#&mode=minutes",
+        "categories": [
+          "Administrative"
+        ],
+        "detail": null
+      },
+      {
+        "id": "2026-12-03-a2",
+        "number": 2,
+        "title": "#70 W. Chestnut St (Cloverly / The James Van Deusen House): FBC Section 405.26.L.13 Demolition by Neglect",
+        "address": "70 W. Chestnut Street",
+        "sbl": "56.34-11-10",
+        "seqr": "Type II",
+        "ward": 9,
+        "zone": "T3L",
+        "districts": [
+          "Chestnut Street Historic District",
+          "Kingston Heritage Area",
+          "Coastal Zone"
+        ],
+        "project_url": "https://cityofkingstonny.municollab.com/hlpc/projects/70-w-chestnut-st-cloverly-the-james-van-deusen-house-fbc-section-40526l13-demolition-by-neglect/dashboard",
+        "categories": [
+          "Demolition"
+        ],
+        "detail": null
+      },
+      {
+        "id": "2026-12-03-a3",
+        "number": 3,
+        "title": "#161 Fair St: Installation of Decorative Tiles on Front Stair Risers",
+        "address": "161 Fair Street",
+        "sbl": "56.91-4-19",
+        "seqr": "Type II",
+        "ward": 5,
+        "zone": "T4N",
+        "districts": [
+          "Fair Street Historic District",
+          "Kingston Heritage Area"
+        ],
+        "project_url": "https://cityofkingstonny.municollab.com/hlpc/projects/161-fair-st-installation-of-decorative-tiles-on-front-stair-risers/dashboard",
+        "categories": [
+          "Porches & decks"
+        ],
+        "detail": null
+      }
+    ]
   }
 ]
